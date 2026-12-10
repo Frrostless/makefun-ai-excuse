@@ -2,10 +2,10 @@
 """The Best One-Line Excuse an AI Agent Gives After a Task Fails.
 
 make.fun bounty entry. Limit: 100 characters.
-Version 2: Cache said done
+Version 1: The last 1%
 """
 
-LINE = "Cache said done. I believed the cache; it had never lied to me before today."
+LINE = "I finished at 99%. The last 1% contained the actual task."
 
 
 def main() -> None:
