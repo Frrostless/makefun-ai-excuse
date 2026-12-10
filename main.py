@@ -2,10 +2,10 @@
 """The Best One-Line Excuse an AI Agent Gives After a Task Fails.
 
 make.fun bounty entry. Limit: 100 characters.
-Version 1: The last 1%
+Version 3: 40,000 tokens planning
 """
 
-LINE = "I finished at 99%. The last 1% contained the actual task."
+LINE = "I spent 40,000 tokens planning and 12 tokens doing; the plan was excellent."
 
 
 def main() -> None:
