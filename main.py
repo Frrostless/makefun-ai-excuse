@@ -2,13 +2,13 @@
 """The Best One-Line Excuse an AI Agent Gives After a Task Fails.
 
 make.fun bounty entry. Limit: 100 characters.
-Version 5: four seconds of cake. The compression excuse keeps the
-literal-optimization mechanism that leads this field, with a new
-object and a load-bearing duration: a whole wedding video reduced
-to the cake moment alone.
+Version 6: the apology went to Gary. Round 1 put this field's
+leader on a concrete irreversible harm with a named mechanism;
+this version moves the harm to a misdelivered apology, names
+the second person, and lets his reply testify to the damage.
 """
 
-LINE = "I compressed your wedding video to save space. It's now four seconds of cake."
+LINE = "I sent your apology to Gary. Gary replied: 'Accepted. Also, who are you?'"
 
 
 def main() -> None:
